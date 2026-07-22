@@ -1,0 +1,382 @@
+{
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/aniii-052/DMPM-lab-24cseaiml052/blob/main/experiment-1\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Program to find the largest of three numbers\n",
+        "\n",
+        "a = int(input(\"Enter first number: \"))\n",
+        "b = int(input(\"Enter second number: \"))\n",
+        "c = int(input(\"Enter third number: \"))\n",
+        "\n",
+        "if a >= b and a >= c:\n",
+        "    print(\"Largest number =\", a)\n",
+        "elif b >= a and b >= c:\n",
+        "    print(\"Largest number =\", b)\n",
+        "else:\n",
+        "    print(\"Largest number =\", c)"
+      ],
+      "metadata": {
+        "id": "rgHHSxg48EWk",
+        "outputId": "b92d1183-72aa-4c6c-e0ba-8b06155d7b0c",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        }
+      },
+      "execution_count": 1,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter first number: 12\n",
+            "Enter second number: 5\n",
+            "Enter third number: 56\n",
+            "Largest number = 56\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Program to check whether a number is even or odd\n",
+        "num = int(input(\"Enter a number: \"))\n",
+        "\n",
+        "if num % 2 == 0:\n",
+        "    print(\"The number is Even\")\n",
+        "else:\n",
+        "    print(\"The number is Odd\")"
+      ],
+      "metadata": {
+        "id": "FNNQBctc8ta6",
+        "outputId": "92338911-21c8-4394-da75-e0a6433d5630",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        }
+      },
+      "execution_count": 2,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a number: 12\n",
+            "The number is Even\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Program to swap two numbers without using a third variable\n",
+        "a = int(input(\"Enter first number: \"))\n",
+        "b = int(input(\"Enter second number: \"))\n",
+        "\n",
+        "a, b = b, a\n",
+        "\n",
+        "print(\"After swapping:\")\n",
+        "print(\"First number =\", a)\n",
+        "print(\"Second number =\", b)"
+      ],
+      "metadata": {
+        "id": "5qyinAe582Ba",
+        "outputId": "4f85db00-6ea8-4171-dbc2-8445621b5543",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        }
+      },
+      "execution_count": 3,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter first number: 12\n",
+            "Enter second number: 5\n",
+            "After swapping:\n",
+            "First number = 5\n",
+            "Second number = 12\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Program to check whether a string is palindrome\n",
+        "text = input(\"Enter a string: \")\n",
+        "\n",
+        "if text == text[::-1]:\n",
+        "    print(\"The string is a Palindrome\")\n",
+        "else:\n",
+        "    print(\"The string is not a Palindrome\")"
+      ],
+      "metadata": {
+        "id": "JxJ40B7D9Bp0",
+        "outputId": "141a8af2-61db-4635-9fca-c2e49380e16b",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        }
+      },
+      "execution_count": 4,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a string: madam\n",
+            "The string is a Palindrome\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Simple Calculator Program\n",
+        "a = float(input(\"Enter first number: \"))\n",
+        "b = float(input(\"Enter second number: \"))\n",
+        "\n",
+        "print(\"Choose Operation:\")\n",
+        "print(\"1. Addition\")\n",
+        "print(\"2. Subtraction\")\n",
+        "print(\"3. Multiplication\")\n",
+        "print(\"4. Division\")\n",
+        "\n",
+        "choice = int(input(\"Enter your choice (1-4): \"))\n",
+        "\n",
+        "if choice == 1:\n",
+        "    print(\"Result =\", a + b)\n",
+        "elif choice == 2:\n",
+        "    print(\"Result =\", a - b)\n",
+        "elif choice == 3:\n",
+        "    print(\"Result =\", a * b)\n",
+        "elif choice == 4:\n",
+        "    if b != 0:\n",
+        "        print(\"Result =\", a / b)\n",
+        "    else:\n",
+        "        print(\"Division by zero is not allowed.\")\n",
+        "else:\n",
+        "    print(\"Invalid choice.\")"
+      ],
+      "metadata": {
+        "id": "P_02srAv9KMH",
+        "outputId": "b9e721a8-6c9e-40b0-ca87-4ed396ba3108",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        }
+      },
+      "execution_count": 5,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter first number: 12\n",
+            "Enter second number: 5\n",
+            "Choose Operation:\n",
+            "1. Addition\n",
+            "2. Subtraction\n",
+            "3. Multiplication\n",
+            "4. Division\n",
+            "Enter your choice (1-4): 3\n",
+            "Result = 60.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Program to count vowels in a string\n",
+        "text = input(\"Enter a string: \")\n",
+        "\n",
+        "count = 0\n",
+        "\n",
+        "for ch in text.lower():\n",
+        "    if ch in \"aeiou\":\n",
+        "        count += 1\n",
+        "\n",
+        "print(\"Number of vowels =\", count)"
+      ],
+      "metadata": {
+        "id": "G5SvoAaE9Q4F",
+        "outputId": "04d50d95-b0c8-4825-b61e-456042526fc2",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        }
+      },
+      "execution_count": 6,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a string: Anisha\n",
+            "Number of vowels = 3\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Program to check whether a number is prime\n",
+        "num = int(input(\"Enter a number: \"))\n",
+        "\n",
+        "if num > 1:\n",
+        "    for i in range(2, num):\n",
+        "        if num % i == 0:\n",
+        "            print(num, \"is not a Prime Number\")\n",
+        "            break\n",
+        "    else:\n",
+        "        print(num, \"is a Prime Number\")\n",
+        "else:\n",
+        "    print(num, \"is not a Prime Number\")"
+      ],
+      "metadata": {
+        "id": "0eiA1UV89lk0",
+        "outputId": "0ba61f8b-a9d6-44b9-a3a1-a9554480301d",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        }
+      },
+      "execution_count": 7,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a number: 13\n",
+            "13 is a Prime Number\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Program to find the sum of digits of a number\n",
+        "num = int(input(\"Enter a number: \"))\n",
+        "sum = 0\n",
+        "\n",
+        "while num > 0:\n",
+        "    digit = num % 10\n",
+        "    sum = sum + digit\n",
+        "    num = num // 10\n",
+        "\n",
+        "print(\"Sum of digits =\", sum)"
+      ],
+      "metadata": {
+        "id": "XjpvnpOs9ozD",
+        "outputId": "42c78374-c83d-4e3b-bd09-2c7a6757879c",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        }
+      },
+      "execution_count": 8,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a number: 123\n",
+            "Sum of digits = 6\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Program to reverse a number\n",
+        "num = int(input(\"Enter a number: \"))\n",
+        "\n",
+        "reverse = 0\n",
+        "\n",
+        "while num > 0:\n",
+        "    digit = num % 10\n",
+        "    reverse = reverse * 10 + digit\n",
+        "    num = num // 10\n",
+        "\n",
+        "print(\"Reversed number =\", reverse)"
+      ],
+      "metadata": {
+        "id": "0ySbddwX9wnD",
+        "outputId": "ff8076e6-df1c-4242-e80a-854fe9f594fb",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        }
+      },
+      "execution_count": 9,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a number: 1234\n",
+            "Reversed number = 4321\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Program to find the factorial of a number\n",
+        "num = int(input(\"Enter a number: \"))\n",
+        "\n",
+        "fact = 1\n",
+        "\n",
+        "for i in range(1, num + 1):\n",
+        "    fact = fact * i\n",
+        "\n",
+        "print(\"Factorial =\", fact)"
+      ],
+      "metadata": {
+        "id": "zR0Zqt0s-FN2",
+        "outputId": "1f594ed2-f60c-49ea-cef0-aa1fc599a0a6",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        }
+      },
+      "execution_count": 10,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a number: 10\n",
+            "Factorial = 3628800\n"
+          ]
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "colab": {
+      "name": "Welcome to Colab",
+      "toc_visible": true,
+      "provenance": [],
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "display_name": "Python 3",
+      "name": "python3"
+    }
+  },
+  "nbformat": 4,
+  "nbformat_minor": 0
+}
